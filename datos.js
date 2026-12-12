@@ -204,10 +204,12 @@ const PRACTICA = {
   //  3. En GitHub entra a  recursos/pilas-engine/  y sube la carpeta «proyecto» completa.
   //  4. Escribe en embed y enlace:  "recursos/pilas-engine/proyecto/index.html"
   //  Si el juego está publicado en internet, pega aquí su enlace.
-  software: {
+software: {
     titulo: "Software educativo",
     descripcion: "Juego educativo elaborado en Pilas Engine como recurso educativo digital de la práctica.",
     plataforma: "Pilas Engine",
-    embed: "https://app.pilas-engine.com.ar/#/proyecto/fa1c89e8-91a8-4a75-9450-41bcfe034453",
+        embed: "recursos/pilas-engine/proyecto/index.html",
+    enlace: "recursos/pilas-engine/proyecto/index.html",
+    proporcion: "4 / 3"
   }
 };
