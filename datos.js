@@ -83,8 +83,8 @@ const PRACTICA = {
 
   // Documento de las planificaciones en formato flipbook (Heyzine, Issuu, Drive…)
   flipbook: {
-    embed: "https://heyzine.com/flip-book/1cd065980e.html",
-    enlace: "https://heyzine.com/flip-book/1cd065980e.html"
+    embed: "<a href="https://online.flippingbook.com/view/62087591/" class="fbo-embed" data-fbo-id="e4c05b6876" data-fbo-ratio="3:2" data-fbo-lightbox="yes" data-fbo-width="100%" data-fbo-height="auto" data-fbo-version="1" style="max-width: 100%">7mo - MATEMÁTICA - PLANIFICACION MICROCURRICULAR</a><script async defer src="https://online.flippingbook.com/EmbedScriptUrl.aspx?m=redir&hid=62087591"></script>",
+    
   },
 
   planificaciones: [
