@@ -208,9 +208,6 @@ const PRACTICA = {
     titulo: "Software educativo",
     descripcion: "Juego educativo elaborado en Pilas Engine como recurso educativo digital de la práctica.",
     plataforma: "Pilas Engine",
-    embed: "[Abrir este proyecto en el editor de pilas](https://app.pilas-engine.com.ar/#/proyecto/57b1c403-06de-4bc7-9240-8bc1df19f00e)
-
-<iframe src="https://app.pilas-engine.com.ar/#/proyecto/57b1c403-06de-4bc7-9240-8bc1df19f00e?sin_cabecera=true" width=500 height=500></iframe>",
-    proporcion: "4 / 3"
+    embed: "https://app.pilas-engine.com.ar/#/proyecto/fa1c89e8-91a8-4a75-9450-41bcfe034453",
   }
 };
